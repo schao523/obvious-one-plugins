@@ -90,6 +90,13 @@
         "path": "./plugins/cool-leadership-coach",
         "source": "local"
       }
+    },
+    {
+      "name": "gpt-0564fa930f0f456ee4f9de0156eb9f07",
+      "source": {
+        "path": "./plugins/gpt-0564fa930f0f456ee4f9de0156eb9f07",
+        "source": "local"
+      }
     }
   ]
 }
