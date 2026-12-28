@@ -5079,13 +5079,13 @@
       "targets": {
         "codex": {
           "artifact": {
-            "content_sha256": "776760235c1bb2d215b56b6f5636f4a1398ef665ea4e86113aa725350d218a3e",
-            "file_count": 81,
+            "content_sha256": "2ef0e4ed6c2850d529ee3587c2725546505f77a9c8b4f262a350e262e142d8eb",
+            "file_count": 82,
             "files": [
               {
                 "path": ".codex-plugin/plugin.json",
-                "sha256": "dee4975000a5a26432ec9295e4321398392b99e37e2092349861736cf052dbba",
-                "size": 746
+                "sha256": "5142dd253968d1bb1422a0889914ba601272dd72c8bf2946fd4bd98cb7533498",
+                "size": 752
               },
               {
                 "path": "DISTRIBUTION.md",
@@ -5104,8 +5104,8 @@
               },
               {
                 "path": "README.md",
-                "sha256": "fdca4fe14e9db6be8f999f3f79b71c6be8214379718f750ebffb20437f3cfaaa",
-                "size": 3587
+                "sha256": "81b5dc4be825f1d857160916bf447a95c99a2ba5cb89a6a06b11adce971aaeb3",
+                "size": 4644
               },
               {
                 "path": "SECURITY.md",
@@ -5134,13 +5134,13 @@
               },
               {
                 "path": "docs/runtime-compatibility.md",
-                "sha256": "b6d363ee1be7667b7e0e3386c62b77d2b5b386a15b051c02a4c67f00c4327a80",
-                "size": 8339
+                "sha256": "c8fdf171f882262ea87b81a260494528e4d2f1b24fe2ada247435b228f00db5f",
+                "size": 11006
               },
               {
                 "path": "plugin.json",
-                "sha256": "088d6fcbf5d913807d7a53ad0219a1621bf577c0ad1be6e78ef65b06182ae50c",
-                "size": 928
+                "sha256": "841604099b9d33fa27a7faafe24a91310dea45e4a9422c7cf722d73fd4039533",
+                "size": 902
               },
               {
                 "path": "runtime/T1-T7-runtime-scenarios.md",
@@ -5199,8 +5199,8 @@
               },
               {
                 "path": "scripts/plugin_builder_core/approvals.py",
-                "sha256": "f261a4c1d6a2bce0028ea0256cfb1859933408b45f5625e25b493deb04a54192",
-                "size": 16125
+                "sha256": "937c3bb9c50aef6bb4b2f2a81a4fb09ae8f3afb77ad824932b1eadb41b7b948d",
+                "size": 16425
               },
               {
                 "path": "scripts/plugin_builder_core/artifact_quality.py",
@@ -5219,13 +5219,18 @@
               },
               {
                 "path": "scripts/plugin_builder_core/candidate_identity.py",
-                "sha256": "284aa13527a22944fd3a809e6f2d3c5ad0acb986213d12ed57b41cf2ebb21a27",
-                "size": 3775
+                "sha256": "c236a43f897d2c851b35d6c9ab20b12da22b6a9ac4ccb9ef2ef60bfbdf93a352",
+                "size": 4537
+              },
+              {
+                "path": "scripts/plugin_builder_core/effective_inventory.py",
+                "sha256": "32e9574b8703b5050dd7b285ba56475c4e666bfb06dadf2a7801cd32c7cad47c",
+                "size": 18131
               },
               {
                 "path": "scripts/plugin_builder_core/evidence.py",
-                "sha256": "896f8e0abfa03acb14cb2ec3d79501429586bc8fd52d76bca70d28d90d8fab78",
-                "size": 35524
+                "sha256": "ec992e5a0e4f6ef0b3349d3d0f45ec17129bea7b08c7affadb937177f1a2e339",
+                "size": 37594
               },
               {
                 "path": "scripts/plugin_builder_core/handoff_normalization.py",
@@ -5234,8 +5239,8 @@
               },
               {
                 "path": "scripts/plugin_builder_core/implementation_plan.py",
-                "sha256": "36c7c22d9ffe9876fc723111a057a787baabe326255602f1091fc214a3fa850f",
-                "size": 26027
+                "sha256": "d98ad718d53052b0164be15ca2efa0bc86f4d98fa62751ecdb63844e832a7b49",
+                "size": 26372
               },
               {
                 "path": "scripts/plugin_builder_core/inspection.py",
@@ -5254,18 +5259,18 @@
               },
               {
                 "path": "scripts/plugin_builder_core/mcp_realization.py",
-                "sha256": "eb76c5f558c9275e6d2deea7efe1345c1ac4bc38820972e0e0f2e9b576e558a5",
-                "size": 8113
+                "sha256": "9c6f44337b39d549a58a54e071a205d13fa50b39299fb540e8726f1bf391576f",
+                "size": 8026
               },
               {
                 "path": "scripts/plugin_builder_core/packaging.py",
-                "sha256": "785034a32f1e5ea7d474490f1ad9aed4dd3bdbb99507480793c405e323514102",
-                "size": 14896
+                "sha256": "7910ed43bc581f1df361cfd8d8f155dc3be9b08a1bcd527b3a953fce5119f2d6",
+                "size": 15462
               },
               {
                 "path": "scripts/plugin_builder_core/proposed_tree.py",
-                "sha256": "fbc1f48e940d1b2f664ac2c49a7b785fe0fc468383558f3567321ce827768469",
-                "size": 9077
+                "sha256": "b88b32d59d9d8cd57ce914034aa56beca8ce00e0c766fcbd72d325a7210ff8fa",
+                "size": 9084
               },
               {
                 "path": "scripts/plugin_builder_core/result.py",
@@ -5274,8 +5279,8 @@
               },
               {
                 "path": "scripts/plugin_builder_core/runtime_adapters.py",
-                "sha256": "646513da62aa3be4303469b31666a4ffba26d17643bb81d142cc8165984aaaff",
-                "size": 7166
+                "sha256": "fe6bf86c141d2e2bcbd46dbf3989b696072ee944bcfc3a625caff2d0bbff14af",
+                "size": 7805
               },
               {
                 "path": "scripts/plugin_builder_core/runtime_commands.py",
@@ -5309,13 +5314,13 @@
               },
               {
                 "path": "scripts/plugin_builder_core/update_candidate.py",
-                "sha256": "4eca3649198cb2cffdaab9c36399c6cf6c24d42437eacb7bb3dc05bddcf222ca",
-                "size": 12157
+                "sha256": "b7856b12e4ae7e24396ed2cd902475ef060a8548d06fd0c731deb773480f9db9",
+                "size": 12224
               },
               {
                 "path": "scripts/plugin_builder_core/verification.py",
-                "sha256": "5ff796b6271580770a4dc233bb8486841987c523222d1441cc7af2d9cc9fa6d2",
-                "size": 19128
+                "sha256": "4eb716f99bcde2912e0c368c78616c38cbc9d7914a10f726e8b8df95984eba0e",
+                "size": 19173
               },
               {
                 "path": "scripts/vendor/obvious_one_plugin_framework/__init__.py",
@@ -5424,8 +5429,8 @@
               },
               {
                 "path": "skills/building-and-updating-plugins/references/candidate-and-update-contract.md",
-                "sha256": "e704c03ae2fda7bf224a4f34516750875b658d476e4dd19a998a2195fd6b05d0",
-                "size": 1851
+                "sha256": "6d9736ed98b5863074d087df4ac12f2a379cfb2379c4bed60bbcc82d7c134433",
+                "size": 2510
               },
               {
                 "path": "skills/guiding-plugin-builder-sessions/SKILL.md",
@@ -5459,8 +5464,8 @@
               },
               {
                 "path": "skills/planning-plugin-implementations/references/input-and-plan-contract.md",
-                "sha256": "436f3278b0d1295d4d19838cc52f4d7ea933a83e9757b068086a80d77e80b490",
-                "size": 3925
+                "sha256": "a56a2bdc496d9896022c734417779a5d448730515d671811c274bed1879eb3cd",
+                "size": 5863
               },
               {
                 "path": "skills/planning-plugin-implementations/references/requirement-coverage-contract.md",
@@ -5479,16 +5484,16 @@
               },
               {
                 "path": "skills/verifying-and-packaging-plugins/references/evidence-and-package-contract.md",
-                "sha256": "83bb8b49a34b308d9c038f66df7e16cb5ab3e5e92f0f59154e7c021858f5a344",
-                "size": 2315
+                "sha256": "57ea6e91aee3f35e284af2b6027514cb841e877117a1978d3d67251d82aaf432",
+                "size": 3086
               },
               {
                 "path": "skills/verifying-and-packaging-plugins/references/tool-evidence-contract.md",
-                "sha256": "bc06c4dffa70fe0c9d55ca3511d94a716341a1edefc5d9a496c9876a888aece5",
-                "size": 2966
+                "sha256": "3041daa439010240441a7681a6df76d5b269908335b3faa56bee14b8cddd7a90",
+                "size": 3609
               }
             ],
-            "total_bytes": 557328
+            "total_bytes": 587888
           },
           "mode": "build",
           "path": "plugins/plugin-builder",
@@ -5498,7 +5503,7 @@
           "state": "NOT APPLICABLE"
         }
       },
-      "version": "1.0.2"
+      "version": "1.0.4"
     },
     {
       "clawhub": {
