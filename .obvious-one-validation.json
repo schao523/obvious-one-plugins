@@ -6463,13 +6463,13 @@
       "targets": {
         "codex": {
           "artifact": {
-            "content_sha256": "a5797d3f5a51923485f1cefe80d182d89f5de747b96bcbc096cca09fa40f0652",
+            "content_sha256": "4baf5ea4c810320d694e4f98661cfc62ba57b75d4b53956f6153eaa4bef0886c",
             "file_count": 37,
             "files": [
               {
                 "path": ".codex-plugin/plugin.json",
-                "sha256": "e19b3fb05c8edf9773e37822cb11eca86111f4fdbb1955503e36d96b1507e330",
-                "size": 1503
+                "sha256": "e8d6ae7440cab025f9fba4df10c255e9785b11074b9e9561df39976709b26c17",
+                "size": 1488
               },
               {
                 "path": "DISTRIBUTION.md",
@@ -6488,8 +6488,8 @@
               },
               {
                 "path": "README.md",
-                "sha256": "574fec78f7e6ddb840ba2207380aa40fe697ef66756a4d3a9bed6c2874e8794b",
-                "size": 1263
+                "sha256": "2f1945b55a8c99fb965e6bd3a94f95c0a8551bd3e18084b846fd18c0976f1cbe",
+                "size": 1892
               },
               {
                 "path": "SECURITY.md",
@@ -6508,18 +6508,18 @@
               },
               {
                 "path": "docs/application-invariants.md",
-                "sha256": "339d0a3202aafcb58c2c375e469b971fd2c4b5bebc4c44aa50425f56d627f100",
-                "size": 943
+                "sha256": "8bfba9ebbc6a193445b0d9fd7064ace960c0e910fae1a38a7468e99788680c9a",
+                "size": 1252
               },
               {
                 "path": "docs/runtime-compatibility.md",
-                "sha256": "31d4faeeeddbfa75e5ffd8116fe32419017428b23e8ed1cc9ffb12928c3dfc6b",
-                "size": 1540
+                "sha256": "10bff1dac2548843243ce6fb2d0e33fc22ba1f579a1d99eaa2d8b50f63961d17",
+                "size": 1768
               },
               {
                 "path": "docs/source-decisions.md",
-                "sha256": "4c85d0abae4f6fde4139da76052df61abc7bbc0ffb1eec0ed925010a36b32c95",
-                "size": 1129
+                "sha256": "e4b903d76f38f3cc6dd75368717655dcf5b6d6260edcd69d4adc1583be2e8aa2",
+                "size": 1799
               },
               {
                 "path": "docs/source-inventory.json",
@@ -6538,13 +6538,13 @@
               },
               {
                 "path": "scripts/vibe_designer.py",
-                "sha256": "aabbfa9d87bfe751e9894d02f937f2aa466f1f768f62073250dea37c65066c73",
-                "size": 10333
+                "sha256": "2c942eb229317bb9f8858c90e17db3a91086a20462765721909496c741692e7d",
+                "size": 17612
               },
               {
                 "path": "skills/creating-implementation-prompts/SKILL.md",
-                "sha256": "da994498b33fbbfd12063ff6a667292fb2b17cf62ad543935db0271ba5e4a2ce",
-                "size": 1205
+                "sha256": "0f1c70e38bc26f35e51c2869fdfd9abbda6c648081780976db90bc005a22a72b",
+                "size": 1373
               },
               {
                 "path": "skills/creating-implementation-prompts/agents/openai.yaml",
@@ -6553,13 +6553,13 @@
               },
               {
                 "path": "skills/creating-implementation-prompts/references/prompt-contract.md",
-                "sha256": "f2e81e93da5f577e2f892ae21e648ecfe4feded8cc541b9000197bfa30a9989f",
-                "size": 899
+                "sha256": "b597ace2583c905830567be51c8b32d53d1d6d51a0e8510e852b4215214a30cd",
+                "size": 1290
               },
               {
                 "path": "skills/creating-repo-development-packages/SKILL.md",
-                "sha256": "e2bafc3a3c464925e59dccb02467e4a285c8dff5bef728709b3efdefc63a0369",
-                "size": 1250
+                "sha256": "91f79ceb248d0fe5b19c583c7ec140bbebd7b2cbdee5a583da4153e0f5850dc6",
+                "size": 1368
               },
               {
                 "path": "skills/creating-repo-development-packages/agents/openai.yaml",
@@ -6568,13 +6568,13 @@
               },
               {
                 "path": "skills/creating-repo-development-packages/references/repo-package-contract.md",
-                "sha256": "97aa9a714da2d98f96ca2c72aa1cc856a86a35108f063c02742d88091890bc80",
-                "size": 1226
+                "sha256": "9c50d9129e0871d2500410dfb805cba6b461364bf9be35e8379c7bab142484b6",
+                "size": 1683
               },
               {
                 "path": "skills/creating-software-design-specifications/SKILL.md",
-                "sha256": "298232ead86c303c483faab828cbec18c817caf1223df33e14dbff7f2a2d21b5",
-                "size": 1589
+                "sha256": "7c4ab421c33581f668cb6263abd76eeff20b383bd576c2827184a65d582cdd66",
+                "size": 2169
               },
               {
                 "path": "skills/creating-software-design-specifications/agents/openai.yaml",
@@ -6583,13 +6583,13 @@
               },
               {
                 "path": "skills/creating-software-design-specifications/references/software-design-contract.md",
-                "sha256": "3f875fbc33f0d95ef076cd985df142d60579187902b2edf8365e652b5282970f",
-                "size": 2604
+                "sha256": "96f6a906c6b495cc883ed3c4f9a141c4f04064c9ee26b64cdf8b7be92bc8ba86",
+                "size": 4064
               },
               {
                 "path": "skills/designing-data-services-and-workflows/SKILL.md",
-                "sha256": "1ce4c74a4edaba2b8331e6b012fc73b624f3649b93f580fdbd023fab445722d6",
-                "size": 1594
+                "sha256": "54aa4d5497359c946c3a254b2cd20a6ecd150102c553b7864ce93106a8afaa78",
+                "size": 1722
               },
               {
                 "path": "skills/designing-data-services-and-workflows/agents/openai.yaml",
@@ -6603,13 +6603,13 @@
               },
               {
                 "path": "skills/designing-data-services-and-workflows/references/workflow-execution-map.md",
-                "sha256": "1f70c7c922869dee203c0146511cec0b27fb1d6d1ec112739c0ecdbf49500674",
-                "size": 1799
+                "sha256": "30fc770ed37cb7347bf85490dd5fd1073b2b3d13cda8177f8f3012ba7ab274b4",
+                "size": 1996
               },
               {
                 "path": "skills/guiding-vibe-design-sessions/SKILL.md",
-                "sha256": "3a0bc0140b00f7029bd6171c65b512722e55e875aca55f3234c7de08d1ed46aa",
-                "size": 1791
+                "sha256": "e659eeb5d603fdebf225c62d9b04e0051ee876c640e3ee19b0773ca3eba9bf39",
+                "size": 1988
               },
               {
                 "path": "skills/guiding-vibe-design-sessions/agents/openai.yaml",
@@ -6623,8 +6623,8 @@
               },
               {
                 "path": "skills/planning-software-tests/SKILL.md",
-                "sha256": "bbd14de24313e94d8be370118f16ca344176b6008928820d10edccaed3c5f6d2",
-                "size": 1093
+                "sha256": "7dc830df314f74500c57f8e6c705061b75f2e2362bcf0566cbb518f0c228620d",
+                "size": 1253
               },
               {
                 "path": "skills/planning-software-tests/agents/openai.yaml",
@@ -6638,8 +6638,8 @@
               },
               {
                 "path": "skills/reviewing-software-design-specifications/SKILL.md",
-                "sha256": "bbb98a0eb087e430bd7b2bc3a93b46a8f171233fe7511b3f1ce2f63fda7bbc27",
-                "size": 1157
+                "sha256": "ff11f7bb8507d7e040ef96690bea10bba6b8cf6662aeac7ffb2f45567c0fa357",
+                "size": 1335
               },
               {
                 "path": "skills/reviewing-software-design-specifications/agents/openai.yaml",
@@ -6648,16 +6648,16 @@
               },
               {
                 "path": "skills/reviewing-software-design-specifications/references/review-contract.md",
-                "sha256": "9e7c2b4f8c895c4ca311808e09bb8e6de1942513be1aed020197c5b9fed0bd4b",
-                "size": 956
+                "sha256": "11286bb82f6eca7b3b9636fec225084b9d93fde2b8ea7fc8ad8e128f1e02f582",
+                "size": 1664
               }
             ],
-            "total_bytes": 53671
+            "total_bytes": 67513
           },
           "mode": "verify_existing",
           "path": "plugins/vibe-coding-designer",
           "state": "STATICALLY VERIFIED",
-          "version": "1.0.1"
+          "version": "1.1.0"
         },
         "openclaw": {
           "artifact": {
