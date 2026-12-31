@@ -1,10 +1,11 @@
 # Runtime compatibility
 
-Classification: `PORTABLE`.
+Candidate classification: `CONDITIONALLY PORTABLE` pending installed
+Codex and OpenClaw behavioral validation for this revision.
 
-Codex and OpenClaw consume the same seven skill directories without application-level forks. Codex uses `.codex-plugin/plugin.json`; OpenClaw receives a generated `bundle-plugin` package with `package.json` and `CONTENT-MANIFEST.json`. No runtime adapter, MCP server, external service, setup download, model, or RAG subsystem is required.
+Codex and OpenClaw consume the same seven skill directories without application-level forks. Codex uses `.codex-plugin/plugin.json`; OpenClaw receives a generated `bundle-plugin` package with `package.json` and `CONTENT-MANIFEST.json`. In either artifact, `status` reads `.codex-plugin/plugin.json` and rejects a conflicting OpenClaw package version. No runtime adapter, MCP server, external service, setup download, model, or RAG subsystem is required.
 
-## Runtime evidence
+## Historical runtime evidence
 
 Runtime verification was performed on 2026-09-19 from generated version
 `1.0.0` artifacts:

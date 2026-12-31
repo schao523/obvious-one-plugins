@@ -5,7 +5,9 @@ description: Use when an approved system specification and implementation guidan
 
 # Create Repo Development Packages
 
-Transform the approved system specification into durable development context, not a one-shot code-generation prompt. Read [references/repo-package-contract.md](references/repo-package-contract.md).
+Read [references/repo-package-contract.md](references/repo-package-contract.md) before turning the approved specification into persistent repository guidance.
+
+If a required reference is missing or unreadable, name the file and mark only the affected work `NOT VERIFIED`. Do not reconstruct its rules from memory.
 
 Use `Spec.md` as the product and system source of truth, `AGENTS.md` for repository-local agent behavior and reading order, and `Tasks.md` for dependency-aware implementation work. Create supporting documents only when independent responsibility and repeated use reduce context cost.
 

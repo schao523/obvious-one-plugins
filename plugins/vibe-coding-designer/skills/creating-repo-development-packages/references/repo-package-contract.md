@@ -11,3 +11,10 @@ Add `Architecture.md`, `UI.md`, `API.md`, `Data.md`, `Workflows.md`, `Testing.md
 ## Validation
 
 Check input coverage, document integrity, reference resolution, requirement-to-task traceability, task-to-requirement justification, dependency cycles/order, agent executability, duplication, contradictions, and context efficiency. Report each dimension as `PASS`, `PARTIAL`, or `FAIL` and list blocking issues separately.
+
+Keep the specification mode, adopted contract source/version, and reviewed
+artifact revision in `Spec.md`. Preserve the approved Execution Map verbatim
+when present, with exact IDs and repository-relative references. In `Tasks.md`,
+map acceptance criteria to verification commands or repeatable steps. Record
+the actual structural and semantic evidence, readiness decision, and work
+still to verify. Request owner confirmation before final handoff.
