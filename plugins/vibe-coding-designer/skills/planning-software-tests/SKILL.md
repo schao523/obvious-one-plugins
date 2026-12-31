@@ -5,7 +5,9 @@ description: Use when converting software requirements and acceptance criteria i
 
 # Plan Software Tests
 
-Build a test plan from explicit requirement and acceptance identifiers. Read [references/test-plan-contract.md](references/test-plan-contract.md). Match test layers to the software form: command/exit-code tests for CLI, public-API compatibility for libraries, trigger/retry/idempotency tests for workers, endpoint contracts for services, and interaction/accessibility tests for GUIs.
+Read [references/test-plan-contract.md](references/test-plan-contract.md) before deriving tests from explicit requirement and acceptance identifiers. Match test layers to the software form: command/exit-code tests for CLI, public-API compatibility for libraries, trigger/retry/idempotency tests for workers, endpoint contracts for services, and interaction/accessibility tests for GUIs.
+
+If a required reference is missing or unreadable, name the file and mark only the affected work `NOT VERIFIED`. Do not reconstruct its rules from memory.
 
 Each scenario names its requirement, preconditions, inputs, steps, expected observable result, failure behavior, level, and automation status. Include normal, boundary, invalid, authorization, dependency-failure, and recovery cases when applicable.
 

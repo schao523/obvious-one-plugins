@@ -11,7 +11,9 @@ First determine the simplest software form that satisfies the goal: CLI, TUI, de
 
 ## Session
 
-Read [references/session-contract.md](references/session-contract.md). Ask the next focused question, maintain a concise decision ledger, and visibly distinguish confirmed decisions, assumptions, and open questions. Offer useful defaults with reasons; never silently decide a scope-changing issue.
+Read [references/session-contract.md](references/session-contract.md) before choosing the next discovery step. Ask the next focused question, maintain a concise decision ledger, and visibly distinguish confirmed decisions, assumptions, and open questions. Offer useful defaults with reasons; never silently decide a scope-changing issue.
+
+If a required reference is missing or unreadable, name the file and mark only the affected work `NOT VERIFIED`. Do not reconstruct its rules from memory.
 
 Once sufficient decisions exist, use the focused skill matching the next deliverable:
 

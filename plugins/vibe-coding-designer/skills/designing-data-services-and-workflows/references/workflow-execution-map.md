@@ -16,13 +16,15 @@ Model alternatives as separate transitions. In particular, never describe a
 recoverable path inside a terminal state: route lenient recovery back to a task
 state and strict failure to an end state.
 
-Every transition target must name a declared state. Every `binding_ref`, including compensation and saga steps, must name a declared binding. The graph must have one start state, reachable terminal states, and no reachable path that cannot eventually terminate unless the requirements explicitly define a long-running loop.
+Declare every `on` key in `events` and every `on` value in `states`. Every `binding_ref` in a state, including compensation and saga steps, must name a declared binding. Identifiers are matched as written, including Unicode and slashes. Use the architecture the application requires, including multiple entry points, loops, and long-running processes.
 
 Represent retries with explicit maximum attempts and backoff. Represent compensating actions in reverse dependency order. Include a manual-intervention terminal outcome when automated compensation can fail.
 
 Before returning a workflow, run `python -B scripts/vibe_designer.py
 validate-workflow <workflow.json> --json` when the packaged script is
-available. Otherwise perform the same checks explicitly: declaration shapes,
-unique IDs, transition targets, binding references, exactly one start,
-reachable ends, and termination reachability. Do not call a workflow canonical
-or validated when any check is unperformed or failing.
+available. This checks declarations, event keys, state targets, and binding
+references. If the workflow explicitly requires every state to have a path
+to an end state, add `--require-termination`. This proves a path exists and
+does not prove every execution will stop. Assess any additional entry,
+reachability, or termination requirements in semantic review. If the tool is
+unavailable, distinguish manual reference checks from unperformed checks.

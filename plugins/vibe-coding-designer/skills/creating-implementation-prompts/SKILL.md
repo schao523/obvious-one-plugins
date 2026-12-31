@@ -5,7 +5,9 @@ description: Use when an approved software design must be converted into a self-
 
 # Create Implementation Prompts
 
-Create the prompt from an approved specification; do not use the prompt to change product requirements. Read [references/prompt-contract.md](references/prompt-contract.md).
+Read [references/prompt-contract.md](references/prompt-contract.md) before turning an approved specification into an implementation prompt. Preserve the approved product requirements.
+
+If a required reference is missing or unreadable, name the file and mark only the affected work `NOT VERIFIED`. Do not reconstruct its rules from memory.
 
 Target the selected software form and implementation environment. A CLI prompt asks for commands, outputs, exit codes, and packaging; a library prompt asks for its public API; a worker prompt asks for triggers and failure semantics. Request HTML, Tailwind, responsive behavior, WCAG, or SEO only for a Web interface that needs them.
 
